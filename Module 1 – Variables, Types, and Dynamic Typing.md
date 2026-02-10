@@ -280,5 +280,3 @@ You should now:
 * Be alert to mutable default argument traps.
 
 ---
-
-Would you like me to continue with **Module 2: Indentation, Blocks, and Control Flow** next, or would you prefer a short **practice notebook** (ready to run in VS Code or Jupyter) for Module 1 first?

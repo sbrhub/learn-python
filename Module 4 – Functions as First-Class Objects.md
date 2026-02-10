@@ -295,14 +295,3 @@ print(add5(3))  # 8
 
 ---
 
-## 🚀 Next Up
-
-**Module 5 – Duck Typing and Polymorphism**
-
-We’ll explore:
-
-* Why Python doesn’t need explicit interfaces.
-* How dynamic dispatch and “if it quacks like a duck” polymorphism work.
-* Abstract base classes and `isinstance()` vs `hasattr()`.
-
-Would you like me to go straight into **Module 5**?

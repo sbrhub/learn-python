@@ -304,15 +304,3 @@ Test both `==` and `is`.
 
 ---
 
-## 🚀 Next Up
-
-**Module 8 – Decorators, Generators, and Context Managers (Advanced Pythonic Constructs)**
-
-You’ll learn:
-
-* The full power of `@decorator` syntax.
-* How `yield` and `contextlib` implement resource management (RAII in Python).
-* Building your own context managers with `with`.
-* Combining these patterns for clean, modular design.
-
-Would you like me to continue with **Module 8**?

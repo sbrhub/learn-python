@@ -331,12 +331,3 @@ Write a decorator `@measure` that uses a `timer` context manager to time any fun
 * Together, they make Python incredibly expressive for building clean, modular systems.
 
 ---
-
-## 🧭 Next Steps
-
-You now have all 8 foundational modules of **Python for C++ Developers** — a complete conceptual bridge.
-
-Would you like me to:
-
-1. 📘 Generate a **concise PDF summary** of all 8 modules (for offline review), or
-2. 🧪 Create a **practice project** (e.g. build a small “sensor simulator” that uses decorators, generators, and context managers) to solidify all these concepts?

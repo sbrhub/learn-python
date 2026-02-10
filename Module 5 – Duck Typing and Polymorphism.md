@@ -283,16 +283,3 @@ In Python, **polymorphism emerges from behavior, not ancestry**.
 This gives flexibility — but you must write tests and clear docstrings to ensure interfaces behave as expected.
 
 ---
-
-## 🚀 Next Up:
-
-**Module 6 – Iterators, Generators, and Comprehensions Deep Dive**
-
-You’ll learn:
-
-* The *iterator protocol* (`__iter__`, `__next__`)
-* `for` loops under the hood
-* How to build generators using `yield`
-* Advanced comprehensions and lazy evaluation
-
-Would you like me to continue directly with **Module 6**?

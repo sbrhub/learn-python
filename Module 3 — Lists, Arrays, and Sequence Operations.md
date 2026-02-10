@@ -277,19 +277,3 @@ Predict values.
 
 ---
 
-## 🚀 Next Step
-
-You’re now fluent with Python’s most versatile container.
-Next up:
-
-### 👉 **Module 4 — Functions as First-Class Objects**
-
-We’ll cover:
-
-* def vs lambda
-* positional / keyword arguments
-* default mutable argument trap
-* returning functions, passing functions (callbacks)
-* decorators preview
-
-Would you like me to continue directly with **Module 4**?

@@ -350,5 +350,3 @@ into the `enumerate` form.
    Given `nums = [4,9,15,16,23,42]`, print the first perfect square you find, else `"none"`.
 
 ---
-
-If you want, I can bundle **Modules 1–2 exercises** into a tiny Jupyter/VS Code notebook with solutions hidden under a toggle — or we can jump to **Module 3: Lists vs Arrays (and slicing/comprehensions)** next.

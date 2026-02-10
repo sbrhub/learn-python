@@ -342,16 +342,3 @@ Use `yield from` for delegation.
 
 ---
 
-## 🚀 Next Up
-
-**Module 7 – Python’s Memory and Object Model**
-
-We’ll explore:
-
-* Reference semantics vs value semantics
-* Identity (`is`) vs equality (`==`)
-* Shallow vs deep copies
-* Garbage collection and reference counting
-* Common pitfalls with mutable objects
-
-Would you like me to continue directly with **Module 7**?
